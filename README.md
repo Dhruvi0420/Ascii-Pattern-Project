@@ -1,3 +1,4 @@
+<img width="862" height="1078" alt="Screenshot 2026-07-08 132036" src="https://github.com/user-attachments/assets/af63bc61-1d62-4510-b2e7-99a435272d96" />
 🔠 ASCII Pattern Generator in Java
 
 This is a Java console application that generates ASCII art patterns for characters, words, sentences, and ranges.
